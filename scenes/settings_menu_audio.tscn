@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://c0ons550krjt5"]
+
+[node name="settingsMenu" type="Control" unique_id=2038946085]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="rootMargin" type="MarginContainer" parent="." unique_id=1696566575]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="mainLayout" type="HBoxContainer" parent="rootMargin" unique_id=1478820639]
+layout_mode = 2
+alignment = 1
+
+[node name="sideBar" type="PanelContainer" parent="rootMargin/mainLayout" unique_id=965046140]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+
+[node name="sidebarMargin" type="MarginContainer" parent="rootMargin/mainLayout/sideBar" unique_id=250598116]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="sidebarLayout" type="VBoxContainer" parent="rootMargin/mainLayout/sideBar/sidebarMargin" unique_id=1312354132]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="audioButtons" type="Button" parent="rootMargin/mainLayout/sideBar/sidebarMargin/sidebarLayout" unique_id=1513748551]
+custom_minimum_size = Vector2(140, 45)
+layout_mode = 2
+text = "AUDIO"
+
+[node name="topSpacer" type="Control" parent="rootMargin/mainLayout/sideBar/sidebarMargin/sidebarLayout" unique_id=1036024001]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="contolsButtons" type="Button" parent="rootMargin/mainLayout/sideBar/sidebarMargin/sidebarLayout" unique_id=1029868404]
+custom_minimum_size = Vector2(140, 45)
+layout_mode = 2
+text = "CONTROLS"
+
+[node name="contentPanel" type="PanelContainer" parent="rootMargin/mainLayout" unique_id=1037391068]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="contentMargin" type="MarginContainer" parent="rootMargin/mainLayout/contentPanel" unique_id=213444786]
+layout_mode = 2
+offset_transform_enabled = true
+
+[node name="audioLayout" type="VBoxContainer" parent="rootMargin/mainLayout/contentPanel/contentMargin" unique_id=1589685452]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout" unique_id=610242823]
+layout_mode = 2
+
+[node name="SETTINGS" type="Label" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout" unique_id=527406024]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "SETTINGS"
+
+[node name="AUDIO" type="Label" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout" unique_id=930706863]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Audio"
+
+[node name="masterLabel" type="Label" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout" unique_id=1352641251]
+layout_mode = 2
+text = "MASTER VOLUME"
+
+[node name="volumeControls" type="VBoxContainer" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout" unique_id=1410484391]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="masterSlider" type="HSlider" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout/volumeControls" unique_id=421124138]
+layout_mode = 2
+max_value = 350.0
+value = 80.0
+
+[node name="musicLabel" type="Label" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout/volumeControls" unique_id=980969043]
+layout_mode = 2
+text = "MUSIC VOLUME"
+
+[node name="musicSlider" type="HSlider" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout/volumeControls" unique_id=590297482]
+layout_mode = 2
+value = 80.0
+
+[node name="SFXLabel" type="Label" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout/volumeControls" unique_id=1197976553]
+layout_mode = 2
+text = "SFX VOLUME"
+
+[node name="SFXSlider" type="HSlider" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout/volumeControls" unique_id=1959168724]
+layout_mode = 2
+value = 80.0
+
+[node name="bottomSpacer" type="Control" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout" unique_id=1061018758]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="buttomButtons" type="HBoxContainer" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout" unique_id=1727873055]
+layout_mode = 2
+alignment = 2
+
+[node name="backButton" type="Button" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout/buttomButtons" unique_id=1712970527]
+custom_minimum_size = Vector2(140, 45)
+layout_mode = 2
+text = "BACK"
+
+[node name="saveButton" type="Button" parent="rootMargin/mainLayout/contentPanel/contentMargin/audioLayout/buttomButtons" unique_id=1290165149]
+custom_minimum_size = Vector2(140, 45)
+layout_mode = 2
+text = "SAVE
+"

@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cawy16rbl5xgq"]
+
+[node name="gameMode" type="Control" unique_id=951316853]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="border" type="Panel" parent="." unique_id=1178377141]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="title" type="Label" parent="border" unique_id=1777860935]
+layout_mode = 0
+offset_left = 35.0
+offset_top = 25.0
+offset_right = 98.0
+offset_bottom = 48.0
+text = "TAKYAN"
+
+[node name="localButton" type="Button" parent="border" unique_id=1475337469]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 200.0
+offset_right = 325.0
+offset_bottom = 260.0
+text = "LOCAL"
+
+[node name="multiplayerButton" type="Button" parent="border" unique_id=247168042]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 275.0
+offset_right = 325.0
+offset_bottom = 335.0
+text = "MULTIPLAYER"

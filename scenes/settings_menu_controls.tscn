@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://gxunq6e4mhn1"]
+
+[node name="settings_menuControls" type="Control" unique_id=873477873]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="rootmargin" type="MarginContainer" parent="." unique_id=307076515]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="mainlayout" type="HBoxContainer" parent="rootmargin" unique_id=134885967]
+layout_mode = 2
+
+[node name="sideBar" type="PanelContainer" parent="rootmargin/mainlayout" unique_id=629221709]
+custom_minimum_size = Vector2(170, 0)
+layout_mode = 2
+
+[node name="sideBarMargin" type="MarginContainer" parent="rootmargin/mainlayout/sideBar" unique_id=894053713]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="sidebarLayout" type="VBoxContainer" parent="rootmargin/mainlayout/sideBar/sideBarMargin" unique_id=386651244]
+layout_mode = 2
+
+[node name="audioButton" type="Button" parent="rootmargin/mainlayout/sideBar/sideBarMargin/sidebarLayout" unique_id=385710734]
+layout_mode = 2
+text = "AUDIO"
+
+[node name="controlButton" type="Button" parent="rootmargin/mainlayout/sideBar/sideBarMargin/sidebarLayout" unique_id=918375045]
+layout_mode = 2
+text = "CONTROLS"
+
+[node name="contentPanel" type="PanelContainer" parent="rootmargin/mainlayout" unique_id=878331180]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="contentMargin" type="MarginContainer" parent="rootmargin/mainlayout/contentPanel" unique_id=1236412397]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="controlsLayout" type="VBoxContainer" parent="rootmargin/mainlayout/contentPanel/contentMargin" unique_id=288420496]
+layout_mode = 2
+
+[node name="titileLabel" type="Label" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout" unique_id=1437989848]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "CONTROLS"
+
+[node name="titleSpacer" type="Control" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout" unique_id=460870105]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
+[node name="player1" type="Label" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout" unique_id=751530685]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "PLAYER 1 "
+
+[node name="playerSpacer" type="Control" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout" unique_id=254748276]
+layout_mode = 2
+
+[node name="moveLeftArrow" type="HBoxContainer" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout" unique_id=1095026419]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="actionLabel" type="Label" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout/moveLeftArrow" unique_id=1880919095]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_vertical = 1
+text = "MOVE LEFT"
+
+[node name="keyLabel" type="Label" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout/moveLeftArrow" unique_id=1629045445]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "A"
+
+[node name="changeButton" type="Button" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout/moveLeftArrow" unique_id=1539214230]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "CHANGE"
+
+[node name="jump" type="HBoxContainer" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout" unique_id=1737077416]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="actionLabel" type="Label" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout/jump" unique_id=1993378102]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_vertical = 1
+text = "MOVE RIGHT"
+
+[node name="keyLabel" type="Label" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout/jump" unique_id=1135590307]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "D"
+
+[node name="changeButton" type="Button" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout/jump" unique_id=473951068]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "CHANGE"
+
+[node name="moveLeftArrow3" type="HBoxContainer" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout" unique_id=1144930528]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="actionLabel" type="Label" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout/moveLeftArrow3" unique_id=409604788]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_vertical = 1
+text = "MOVE LEFT"
+
+[node name="keyLabel" type="Label" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout/moveLeftArrow3" unique_id=1977100602]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+text = "A"
+
+[node name="changeButton" type="Button" parent="rootmargin/mainlayout/contentPanel/contentMargin/controlsLayout/moveLeftArrow3" unique_id=1807754941]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "CHANGE"

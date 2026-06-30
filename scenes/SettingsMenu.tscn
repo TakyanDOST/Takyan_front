@@ -1,0 +1,349 @@
+[gd_scene load_steps=1 format=3 uid="uid://settings_menu"]
+
+[node name="SettingsMenu" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+; ─────────────────────────────────────
+; ROOT LAYOUT
+; ─────────────────────────────────────
+
+[node name="HBoxRoot" type="HBoxContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 0
+
+; ─────────────────────────────────────
+; LEFT SIDEBAR
+; ─────────────────────────────────────
+
+[node name="Sidebar" type="ColorRect" parent="HBoxRoot"]
+layout_mode = 2
+custom_minimum_size = Vector2(155, 0)
+size_flags_horizontal = 0
+size_flags_vertical = 3
+color = Color(0.13, 0.13, 0.13, 1.0)
+
+[node name="SidebarVBox" type="VBoxContainer" parent="HBoxRoot/Sidebar"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 12
+offset_top = 12
+offset_left = 8
+offset_right = -8
+
+[node name="AudioTabBtn" type="Button" parent="HBoxRoot/Sidebar/SidebarVBox"]
+layout_mode = 2
+text = "AUDIO"
+custom_minimum_size = Vector2(0, 42)
+flat = false
+theme_override_font_sizes/font_size = 13
+
+[node name="ControlsTabBtn" type="Button" parent="HBoxRoot/Sidebar/SidebarVBox"]
+layout_mode = 2
+text = "CONTROLS"
+custom_minimum_size = Vector2(0, 42)
+flat = false
+theme_override_font_sizes/font_size = 13
+
+; ─────────────────────────────────────
+; VERTICAL DIVIDER
+; ─────────────────────────────────────
+
+[node name="Divider" type="ColorRect" parent="HBoxRoot"]
+layout_mode = 2
+custom_minimum_size = Vector2(2, 0)
+size_flags_vertical = 3
+color = Color(0.22, 0.22, 0.22, 1.0)
+
+; ─────────────────────────────────────
+; CONTENT AREA
+; ─────────────────────────────────────
+
+[node name="ContentArea" type="ColorRect" parent="HBoxRoot"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+color = Color(0.18, 0.18, 0.18, 1.0)
+
+[node name="ContentMargin" type="MarginContainer" parent="HBoxRoot/ContentArea"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 16
+
+[node name="ContentVBox" type="VBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 0
+
+; ── SETTINGS TITLE ──
+
+[node name="SettingsTitle" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox"]
+layout_mode = 2
+text = "SETTINGS"
+theme_override_font_sizes/font_size = 32
+
+[node name="TitleSpacer" type="Control" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 6)
+
+; ─────────────────────────────────────
+; AUDIO PAGE (visible by default)
+; ─────────────────────────────────────
+
+[node name="AudioPage" type="VBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+visible = true
+theme_override_constants/separation = 8
+
+[node name="AudioSubtitle" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/AudioPage"]
+layout_mode = 2
+text = "Audio"
+theme_override_font_sizes/font_size = 16
+
+[node name="AudioSpacer1" type="Control" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/AudioPage"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 4)
+
+[node name="MasterLabel" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/AudioPage"]
+layout_mode = 2
+text = "MASTER VOLUME"
+theme_override_font_sizes/font_size = 12
+
+[node name="MasterSlider" type="HSlider" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/AudioPage"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 24)
+min_value = 0.0
+max_value = 100.0
+value = 40.0
+
+[node name="MusicLabel" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/AudioPage"]
+layout_mode = 2
+text = "MUSIC VOLUME"
+theme_override_font_sizes/font_size = 12
+
+[node name="MusicSlider" type="HSlider" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/AudioPage"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 24)
+min_value = 0.0
+max_value = 100.0
+value = 80.0
+
+[node name="SFXLabel" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/AudioPage"]
+layout_mode = 2
+text = "SFX VOLUME"
+theme_override_font_sizes/font_size = 12
+
+[node name="SFXSlider" type="HSlider" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/AudioPage"]
+layout_mode = 2
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 24)
+min_value = 0.0
+max_value = 100.0
+value = 80.0
+
+; ─────────────────────────────────────
+; CONTROLS PAGE (hidden by default)
+; ─────────────────────────────────────
+
+[node name="ControlsPage" type="VBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+visible = false
+theme_override_constants/separation = 8
+
+[node name="ControlsSubtitle" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+text = "Controls"
+theme_override_font_sizes/font_size = 16
+
+[node name="CtrlSpacer1" type="Control" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 4)
+
+; ── PLAYER 1 ──
+
+[node name="P1Label" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+text = "PLAYER 1"
+theme_override_font_sizes/font_size = 13
+
+[node name="P1MoveLeftRow" type="HBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="P1MoveLeftLabel" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P1MoveLeftRow"]
+layout_mode = 2
+text = "MOVE LEFT"
+custom_minimum_size = Vector2(180, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P1MoveLeftKey" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P1MoveLeftRow"]
+layout_mode = 2
+text = "A"
+custom_minimum_size = Vector2(40, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P1MoveLeftBtn" type="Button" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P1MoveLeftRow"]
+layout_mode = 2
+text = "CHANGE"
+custom_minimum_size = Vector2(100, 32)
+theme_override_font_sizes/font_size = 12
+
+[node name="P1MoveRightRow" type="HBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="P1MoveRightLabel" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P1MoveRightRow"]
+layout_mode = 2
+text = "MOVE RIGHT"
+custom_minimum_size = Vector2(180, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P1MoveRightKey" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P1MoveRightRow"]
+layout_mode = 2
+text = "D"
+custom_minimum_size = Vector2(40, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P1MoveRightBtn" type="Button" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P1MoveRightRow"]
+layout_mode = 2
+text = "CHANGE"
+custom_minimum_size = Vector2(100, 32)
+theme_override_font_sizes/font_size = 12
+
+[node name="P1HitKickRow" type="HBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="P1HitKickLabel" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P1HitKickRow"]
+layout_mode = 2
+text = "HIT / KICK"
+custom_minimum_size = Vector2(180, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P1HitKickKey" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P1HitKickRow"]
+layout_mode = 2
+text = "W"
+custom_minimum_size = Vector2(40, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P1HitKickBtn" type="Button" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P1HitKickRow"]
+layout_mode = 2
+text = "CHANGE"
+custom_minimum_size = Vector2(100, 32)
+theme_override_font_sizes/font_size = 12
+
+; ── SECTION DIVIDER ──
+
+[node name="SectionDivider" type="HSeparator" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+
+; ── PLAYER 2 ──
+
+[node name="P2Label" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+text = "PLAYER 2"
+theme_override_font_sizes/font_size = 13
+
+[node name="P2MoveLeftRow" type="HBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="P2MoveLeftLabel" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P2MoveLeftRow"]
+layout_mode = 2
+text = "MOVE LEFT"
+custom_minimum_size = Vector2(180, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P2MoveLeftKey" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P2MoveLeftRow"]
+layout_mode = 2
+text = "LEFT"
+custom_minimum_size = Vector2(40, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P2MoveLeftBtn" type="Button" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P2MoveLeftRow"]
+layout_mode = 2
+text = "CHANGE"
+custom_minimum_size = Vector2(100, 32)
+theme_override_font_sizes/font_size = 12
+
+[node name="P2MoveRightRow" type="HBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="P2MoveRightLabel" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P2MoveRightRow"]
+layout_mode = 2
+text = "MOVE RIGHT"
+custom_minimum_size = Vector2(180, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P2MoveRightKey" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P2MoveRightRow"]
+layout_mode = 2
+text = "RIGHT"
+custom_minimum_size = Vector2(40, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P2MoveRightBtn" type="Button" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P2MoveRightRow"]
+layout_mode = 2
+text = "CHANGE"
+custom_minimum_size = Vector2(100, 32)
+theme_override_font_sizes/font_size = 12
+
+[node name="P2HitKickRow" type="HBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="P2HitKickLabel" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P2HitKickRow"]
+layout_mode = 2
+text = "HIT / KICK"
+custom_minimum_size = Vector2(180, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P2HitKickKey" type="Label" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P2HitKickRow"]
+layout_mode = 2
+text = "UP"
+custom_minimum_size = Vector2(40, 0)
+theme_override_font_sizes/font_size = 12
+
+[node name="P2HitKickBtn" type="Button" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/ControlsPage/P2HitKickRow"]
+layout_mode = 2
+text = "CHANGE"
+custom_minimum_size = Vector2(100, 32)
+theme_override_font_sizes/font_size = 12
+
+; ─────────────────────────────────────
+; BOTTOM ROW — BACK + SAVE (shared, always visible)
+; ─────────────────────────────────────
+
+[node name="BottomSpacer" type="Control" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BottomRow" type="HBoxContainer" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox"]
+layout_mode = 2
+alignment = 2
+theme_override_constants/separation = 12
+
+[node name="BackBtn" type="Button" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/BottomRow"]
+layout_mode = 2
+text = "BACK"
+custom_minimum_size = Vector2(100, 36)
+theme_override_font_sizes/font_size = 13
+
+[node name="SaveBtn" type="Button" parent="HBoxRoot/ContentArea/ContentMargin/ContentVBox/BottomRow"]
+layout_mode = 2
+text = "SAVE"
+custom_minimum_size = Vector2(100, 36)
+theme_override_font_sizes/font_size = 13

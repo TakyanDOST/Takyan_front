@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://drxw51n4jir1c"]
+
+[node name="mainMenu" type="Control" unique_id=4047475]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="title" type="Label" parent="." unique_id=505347586]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 30.0
+offset_right = 103.0
+offset_bottom = 79.0
+text = "TAKYAN
+"
+
+[node name="playButton" type="Button" parent="." unique_id=710516179]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 180.0
+offset_right = 300.0
+offset_bottom = 240.0
+text = "PLAY 
+"
+
+[node name="howToPlayButton" type="Button" parent="." unique_id=1018593993]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 250.0
+offset_right = 300.0
+offset_bottom = 310.0
+text = "HOW TO PLAY"
+
+[node name="settingButton" type="Button" parent="." unique_id=1521544591]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 320.0
+offset_right = 300.0
+offset_bottom = 380.0
+text = "SETTINGS"
+
+[node name="exitButton" type="Button" parent="." unique_id=841649401]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 390.0
+offset_right = 300.0
+offset_bottom = 450.0
+text = "EXIT"
+
+[node name="creditsButton" type="Button" parent="." unique_id=356959001]
+layout_mode = 0
+offset_left = 1000.0
+offset_top = 600.0
+offset_right = 1061.0
+offset_bottom = 631.0
+text = "credits"

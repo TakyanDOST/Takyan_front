@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://clg3e3u3judyy"]
+
+[node name="settings_menuControls" type="Control" unique_id=1075163910]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="RootMargin" type="MarginContainer" parent="." unique_id=2034601795]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = -40.0
+
+[node name="MainLayout" type="HBoxContainer" parent="RootMargin" unique_id=422102058]
+layout_mode = 2
+
+[node name="SideBar" type="PanelContainer" parent="RootMargin/MainLayout" unique_id=743674923]
+custom_minimum_size = Vector2(180, 0)
+layout_mode = 2
+
+[node name="SidebarMargin" type="MarginContainer" parent="RootMargin/MainLayout/SideBar" unique_id=1659467923]
+layout_mode = 2
+
+[node name="SidebarLayout" type="VBoxContainer" parent="RootMargin/MainLayout/SideBar/SidebarMargin" unique_id=984230452]
+layout_mode = 2
+
+[node name="AudioButton" type="Button" parent="RootMargin/MainLayout/SideBar/SidebarMargin/SidebarLayout" unique_id=1230775953]
+layout_mode = 2
+text = "Audio"
+
+[node name="ControlsButton" type="Button" parent="RootMargin/MainLayout/SideBar/SidebarMargin/SidebarLayout" unique_id=2051113291]
+layout_mode = 2
+text = "Controls"
+
+[node name="ContentPanel" type="PanelContainer" parent="RootMargin/MainLayout" unique_id=1777098877]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ContentMargin" type="MarginContainer" parent="RootMargin/MainLayout/ContentPanel" unique_id=1179043956]
+layout_mode = 2
+
+[node name="ControlsLayout" type="VBoxContainer" parent="RootMargin/MainLayout/ContentPanel/ContentMargin" unique_id=581232110]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout" unique_id=47362651]
+layout_mode = 2
+text = "CONTROLS"
+
+[node name="Player1" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout" unique_id=2044775403]
+layout_mode = 2
+text = "Player 1"
+
+[node name="Player1Grid" type="GridContainer" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout" unique_id=453212343]
+layout_mode = 2
+columns = 3
+
+[node name="P1MoveLeft" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=1376999643]
+layout_mode = 2
+text = "Move Left"
+
+[node name="P1MoveLeftKey" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=746168815]
+layout_mode = 2
+text = "A"
+
+[node name="P1MoveLeftChange" type="Button" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=623466485]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+text = "Change"
+
+[node name="P1MoveRight" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=212874894]
+layout_mode = 2
+text = "Move Right"
+
+[node name="P1MoveRightKey" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=1716057894]
+layout_mode = 2
+text = "D"
+
+[node name="P1MoveRightChange" type="Button" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=1192092683]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+text = "Change"
+
+[node name="P1Jump" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=298378644]
+layout_mode = 2
+text = "Jump"
+
+[node name="P1JumpKey" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=1303850632]
+layout_mode = 2
+text = "W"
+
+[node name="P1JumpChange" type="Button" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=297741429]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+text = "Change"
+
+[node name="P1Attack" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=703215618]
+layout_mode = 2
+text = "Attack"
+
+[node name="P1AttackKey" type="Label" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=1160575104]
+layout_mode = 2
+text = "J"
+
+[node name="P1AttackChange" type="Button" parent="RootMargin/MainLayout/ContentPanel/ContentMargin/ControlsLayout/Player1Grid" unique_id=164539244]
+custom_minimum_size = Vector2(110, 0)
+layout_mode = 2
+text = "Change"

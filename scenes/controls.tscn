@@ -1,0 +1,243 @@
+[gd_scene format=3 uid="uid://cwhfdvoyqfufg"]
+
+[node name="ControlsPage" type="VBoxContainer" unique_id=659616964]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/separation = 4
+
+[node name="ControlsSubtitle" type="Label" parent="." unique_id=1105790856]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Controls"
+
+[node name="CtrlSpacer1" type="Control" parent="." unique_id=664300151]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+
+[node name="P1Label" type="Label" parent="." unique_id=930168427]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "PLAYER 1"
+
+[node name="P1MoveLeftLabel" type="Label" parent="." unique_id=1590606432]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "MOVE LEFT"
+
+[node name="P1MoveLeftRow" type="HBoxContainer" parent="." unique_id=1124964194]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P1MoveLeftKey" type="Label" parent="P1MoveLeftRow" unique_id=963831446]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "A"
+
+[node name="P1MoveLeftBtn" type="Button" parent="P1MoveLeftRow" unique_id=928801469]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
+
+[node name="P1MoveRightLabel" type="Label" parent="." unique_id=252148351]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "MOVE RIGHT"
+
+[node name="P1MoveRightRow" type="HBoxContainer" parent="." unique_id=1367500428]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P1MoveRightKey" type="Label" parent="P1MoveRightRow" unique_id=1192623699]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "D"
+
+[node name="P1MoveRightBtn" type="Button" parent="P1MoveRightRow" unique_id=1713410770]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
+
+[node name="P1MoveUpLabel" type="Label" parent="." unique_id=245098372]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "MOVE UP"
+
+[node name="P1MoveUpRow" type="HBoxContainer" parent="." unique_id=747238367]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P1MoveUpKey" type="Label" parent="P1MoveUpRow" unique_id=112305364]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "W"
+
+[node name="P1MoveUpBtn" type="Button" parent="P1MoveUpRow" unique_id=482507544]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
+
+[node name="P1MoveDownLabel" type="Label" parent="." unique_id=1635045977]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "MOVE DOWN"
+
+[node name="P1MoveDownRow" type="HBoxContainer" parent="." unique_id=506363486]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P1MoveDownKey" type="Label" parent="P1MoveDownRow" unique_id=1542806288]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "S"
+
+[node name="P1MoveDownBtn" type="Button" parent="P1MoveDownRow" unique_id=588855411]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
+
+[node name="P1KickLabel" type="Label" parent="." unique_id=1058375304]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "HIT / KICK"
+
+[node name="P1KickRow" type="HBoxContainer" parent="." unique_id=2040041319]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P1KickKey" type="Label" parent="P1KickRow" unique_id=905958439]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "SPACE"
+
+[node name="P1KickBtn" type="Button" parent="P1KickRow" unique_id=1885824988]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
+
+[node name="SectionDivider" type="HSeparator" parent="." unique_id=1575837644]
+layout_mode = 2
+
+[node name="P2Spacer" type="Control" parent="." unique_id=2079112265]
+custom_minimum_size = Vector2(0, 2)
+layout_mode = 2
+
+[node name="P2Label" type="Label" parent="." unique_id=890964885]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "PLAYER 2"
+
+[node name="P2MoveLeftLabel" type="Label" parent="." unique_id=660437001]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "MOVE LEFT"
+
+[node name="P2MoveLeftRow" type="HBoxContainer" parent="." unique_id=1862087506]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P2MoveLeftKey" type="Label" parent="P2MoveLeftRow" unique_id=1868324063]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "LEFT"
+
+[node name="P2MoveLeftBtn" type="Button" parent="P2MoveLeftRow" unique_id=1188162495]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
+
+[node name="P2MoveRightLabel" type="Label" parent="." unique_id=2055329745]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "MOVE RIGHT"
+
+[node name="P2MoveRightRow" type="HBoxContainer" parent="." unique_id=1096538872]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P2MoveRightKey" type="Label" parent="P2MoveRightRow" unique_id=1467180605]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "RIGHT"
+
+[node name="P2MoveRightBtn" type="Button" parent="P2MoveRightRow" unique_id=585306691]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
+
+[node name="P2MoveUpLabel" type="Label" parent="." unique_id=317684466]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "MOVE UP"
+
+[node name="P2MoveUpRow" type="HBoxContainer" parent="." unique_id=1233739849]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P2MoveUpKey" type="Label" parent="P2MoveUpRow" unique_id=587118739]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "UP"
+
+[node name="P2MoveUpBtn" type="Button" parent="P2MoveUpRow" unique_id=62469915]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
+
+[node name="P2MoveDownLabel" type="Label" parent="." unique_id=95715941]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "MOVE DOWN"
+
+[node name="P2MoveDownRow" type="HBoxContainer" parent="." unique_id=816984250]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P2MoveDownKey" type="Label" parent="P2MoveDownRow" unique_id=553328080]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "DOWN"
+
+[node name="P2MoveDownBtn" type="Button" parent="P2MoveDownRow" unique_id=605449722]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
+
+[node name="P2KickLabel" type="Label" parent="." unique_id=1866433307]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "HIT / KICK"
+
+[node name="P2KickRow" type="HBoxContainer" parent="." unique_id=761014308]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="P2KickKey" type="Label" parent="P2KickRow" unique_id=1354256955]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "ENTER"
+
+[node name="P2KickBtn" type="Button" parent="P2KickRow" unique_id=1948091347]
+custom_minimum_size = Vector2(100, 32)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "CHANGE"
