@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Takyan"
+run/main_scene="uid://drxw51n4jir1c"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 

@@ -1,5 +1,54 @@
 [gd_scene format=3 uid="uid://drxw51n4jir1c"]
 
+[ext_resource type="Texture2D" uid="uid://bcsu6pdmbc23o" path="res://GameMainMenuBackground.png" id="1_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://drp40hcg2fas3" path="res://GameLogo.png" id="2_bqqt6"]
+
+[sub_resource type="Theme" id="Theme_bkyir"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ekxnf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bqqt6"]
+bg_color = Color(0.74509805, 0.74509805, 0.74509805, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l6cm7"]
+bg_color = Color(0, 0, 0, 0.007843138)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ekxnf"]
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wu84c"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8ln24"]
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rtw2f"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oa1go"]
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tbmy8"]
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jk1qb"]
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+
 [node name="mainMenu" type="Control" unique_id=4047475]
 layout_mode = 3
 anchors_preset = 15
@@ -8,52 +57,75 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="title" type="Label" parent="." unique_id=505347586]
-layout_mode = 0
-offset_left = 40.0
-offset_top = 30.0
-offset_right = 103.0
-offset_bottom = 79.0
-text = "TAKYAN
-"
+[node name="background" type="TextureRect" parent="." unique_id=349492989]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ekxnf")
+expand_mode = 1
+stretch_mode = 6
 
-[node name="playButton" type="Button" parent="." unique_id=710516179]
+[node name="LOGO" type="TextureRect" parent="." unique_id=335965377]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 34.0
+offset_right = 320.0
+offset_bottom = 204.0
+texture = ExtResource("2_bqqt6")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="menuButtons" type="VBoxContainer" parent="." unique_id=918777926]
 layout_mode = 0
 offset_left = 40.0
-offset_top = 180.0
-offset_right = 300.0
-offset_bottom = 240.0
+offset_top = 220.0
+offset_right = 80.0
+offset_bottom = 260.0
+
+[node name="playButton" type="Button" parent="menuButtons" unique_id=710516179]
+layout_mode = 2
+theme = SubResource("Theme_bkyir")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ekxnf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_bqqt6")
 text = "PLAY 
 "
+alignment = 0
 
-[node name="howToPlayButton" type="Button" parent="." unique_id=1018593993]
-layout_mode = 0
-offset_left = 40.0
-offset_top = 250.0
-offset_right = 300.0
-offset_bottom = 310.0
+[node name="howToPlayButton" type="Button" parent="menuButtons" unique_id=1018593993]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_l6cm7")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ekxnf")
 text = "HOW TO PLAY"
+alignment = 0
 
-[node name="settingButton" type="Button" parent="." unique_id=1521544591]
-layout_mode = 0
-offset_left = 40.0
-offset_top = 320.0
-offset_right = 300.0
-offset_bottom = 380.0
+[node name="settingButton" type="Button" parent="menuButtons" unique_id=1521544591]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_wu84c")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8ln24")
 text = "SETTINGS"
+alignment = 0
 
-[node name="exitButton" type="Button" parent="." unique_id=841649401]
-layout_mode = 0
-offset_left = 40.0
-offset_top = 390.0
-offset_right = 300.0
-offset_bottom = 450.0
+[node name="exitButton" type="Button" parent="menuButtons" unique_id=841649401]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_rtw2f")
+theme_override_styles/hover = SubResource("StyleBoxFlat_oa1go")
 text = "EXIT"
+alignment = 0
 
 [node name="creditsButton" type="Button" parent="." unique_id=356959001]
 layout_mode = 0
 offset_left = 1000.0
 offset_top = 600.0
-offset_right = 1061.0
-offset_bottom = 631.0
+offset_right = 1082.0
+offset_bottom = 635.0
+theme_override_font_sizes/font_size = 25
+theme_override_styles/normal = SubResource("StyleBoxFlat_tbmy8")
+theme_override_styles/hover = SubResource("StyleBoxFlat_jk1qb")
 text = "credits"
